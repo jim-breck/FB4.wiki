@@ -1,4 +1,5 @@
 ## Getting Started
+### Steps to download, install and run Fish Bioenergetics 4.0
 
 The application uses __R__ as a computing language and __RStudio__ as the supporting interface. You will need both of these programs in order to be able to run Fish Bioenergetics 4.0 on your computer.
 
